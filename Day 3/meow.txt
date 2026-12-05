@@ -1,0 +1,8 @@
+(0,0) (0,4) (4,0) (4,4)
+(0,1) (1,4) (3,0) (4,3)
+
+(0,1) (1,4)
+1 down right 3
+
+Between two tree points, we calculate the distance between P1 and P2 -> x2-x1, y2-y1 -> Z,Y
+Check point one left 
